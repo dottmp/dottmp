@@ -1,5 +1,5 @@
 ```
-things i like: digital privacy, tinkering and creating
+things i like: code, digital privacy and homelabbing
 things i dislike: ssh root@127.0.0.1 && rm -rf /
 
 
